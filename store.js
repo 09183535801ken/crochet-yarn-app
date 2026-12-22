@@ -1,5 +1,5 @@
 // On-device records: rules for stock and money, plus saving to IndexedDB.
-const VERSION='1.0.0', DAY=864e5, now=()=>new Date(), day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const VERSION='1.1.0', DAY=864e5, now=()=>new Date(), day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
 const ago=(n)=>{const d=day0(now());d.setDate(d.getDate()-n);return d};
 const FLOW=['Pending','Confirmed','Preparing','Ready','Completed'], STN={Ready:'Ready for pickup/delivery'};
 const TABLES=['mats','prods','custs','orders','moves','made','audit','photos'];
